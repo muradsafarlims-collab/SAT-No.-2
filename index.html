@@ -1059,9 +1059,15 @@ function bar2(a,b){return '<div class="bar"><i style="width:'+(b?Math.round(a/b*
 
 /* ---------- Accounts (Firebase). Paste your Firebase web config here to turn sign-in on. ---------- */
 var FIREBASE=null;
-/* Example:
-var FIREBASE={apiKey:"...",authDomain:"your-app.firebaseapp.com",projectId:"your-app",appId:"..."};
-*/
+const firebaseConfig = {
+  apiKey: "AIzaSyDmfRoEyrKb1s_cVyIT9eV9aSnwT8LOzX0",
+  authDomain: "sat-no-2.firebaseapp.com",
+  projectId: "sat-no-2",
+  storageBucket: "sat-no-2.firebasestorage.app",
+  messagingSenderId: "546297689473",
+  appId: "1:546297689473:web:d5a8de47892350f8272480",
+  measurementId: "G-20JEVJB70P"
+};
 var ACC={ready:false,user:null,err:'',info:'',mode:'in',status:'',busy:false,pulling:false};
 var pushT=null;
 function fbCfg(){return !!(FIREBASE&&FIREBASE.apiKey&&FIREBASE.projectId);}
