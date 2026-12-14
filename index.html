@@ -1128,9 +1128,16 @@ function bar2(a,b){return '<div class="bar"><i style="width:'+(b?Math.round(a/b*
 
 
 /* ---------- Accounts (Firebase). Paste your Firebase web config here to turn sign-in on. ---------- */
-var FIREBASE=null;
-/* Example:
-var FIREBASE={apiKey:"...",authDomain:"your-app.firebaseapp.com",projectId:"your-app",appId:"..."};
+var FIREBASE=
+{
+  apiKey: "AIzaSyAMkF179iRVm7XBhCnIrCxJATfp4FwADgM",
+  authDomain: "no2daily.firebaseapp.com",
+  projectId: "no2daily",
+  storageBucket: "no2daily.firebasestorage.app",
+  messagingSenderId: "1062736454476",
+  appId: "1:1062736454476:web:a4943c81d30e77368165e9",
+  measurementId: "G-RYLKMTKYZD"
+};EBASE={apiKey:"...",authDomain:"your-app.firebaseapp.com",projectId:"your-app",appId:"..."};
 */
 var ACC={ready:false,user:null,err:'',info:'',mode:'in',status:'',busy:false,pulling:false};
 var pushT=null;
